@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tip Calculator</string>
+    <string name="calculate_tip">Calculer le pourboire</string>
+    <string name="bill_amount">Montant de la facture</string>
+    <string name="how_was_the_service">Qualité du service (%)</string>
+    <string name="round_up_tip">Arrondir le pourboire</string>
+    <string name="tip_amount">Montant du pourboire : %1$s</string>
+</resources>
